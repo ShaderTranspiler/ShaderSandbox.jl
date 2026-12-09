@@ -2,7 +2,7 @@
 
 This is a simple Julia program that can be used to experiment with fragment shaders, heavily inspired by [Íñigo Quílez](https://iquilezles.org/) and [Pol Jeremias](https://www.poljeremias.com/)'s [Shadertoy](https://shadertoy.com).
 
-It has [GLSLTranspiler.jl](https://github.com/szgerii/GLSLTranspiler.jl) integration, since the whole project was created to enable quick testing of shaders generated from Julia code.
+It has [ShaderTranspiler.jl](https://github.com/ShaderTranspiler/ShaderTranspiler.jl) integration (earlier versions use [GLSLTranspiler.jl](https://github.com/szgerii/GLSLTranspiler.jl)), since the whole project was created to enable quick testing of shaders generated from Julia code.
 
 <img width="1920" height="1032" alt="Screenshot of the app displaying a demonstration of a circle's SDF." src="https://github.com/user-attachments/assets/3ea98987-ae51-4104-bf57-84b0e77a55a6" />
 
